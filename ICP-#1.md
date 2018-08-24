@@ -1,7 +1,7 @@
 ### **CS5560 Knowledge Discovery and Management**
 ### **In Class Exercise #1**
 <h2>
-# <p>requires:</p>
+<p># requires:</p>
 <p>1.Create a Scala project In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.</p>
 <p>2.Create GitHub Account.</p>
 <p>a.Create CS5560<your name>ICPSubmissionrepository in remote Github. Clone it to local machine.</p>
