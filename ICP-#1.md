@@ -14,4 +14,6 @@
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP1/screenshot/screenshot1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP1/screenshot/screenshot2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP1/screenshot/screenshot3.png" /></p>
+
+<p><a href="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP1/code">Link to the source code</a></p>
 </h2>
