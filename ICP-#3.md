@@ -1,14 +1,15 @@
 ### **CS5560 Knowledge Discovery and Management**
 ### **In Class Exercise #1**
-<h2><p>hi</p>
-</h2>
+<h2><p></p></h2>
 
 ### **1. overview**
 <p>OpenIE and WordNet is used in this exercise.</p>
 
 
 ### **2. technique**
-
+<p>   1. OpenIE</p>
+<p>   It refers to the extraction  of structured  relation triples  from plain  text.</p>
+<p>   2. WordNet</p>
 ### **3. results**
 
 <h2>
