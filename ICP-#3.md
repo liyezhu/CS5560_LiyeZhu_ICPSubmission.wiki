@@ -6,11 +6,11 @@ Explain meaningful results from the output from the topic.
 ### **In Class Exercise #1**
 <h2>
 </h2>
-# **1. overview**
+### **1. overview**
 OpenIE and WordNet is used in this exercise.
-# **2. technique**
+### **2. technique**
 
-# **3. results**
+### **3. results**
 
 <h2>
 <p>Here's the screenshots:</p>
