@@ -1,15 +1,11 @@
-Submit your ICP3 with an explanation of each technique corresponding to your abstract.
-
-Explain meaningful results from the output from the topic.
-
 ### **CS5560 Knowledge Discovery and Management**
 ### **In Class Exercise #1**
-<h2>
+<h2><p>hi</p>
 </h2>
+
 ### **1. overview**
-<h1>
 <p>OpenIE and WordNet is used in this exercise.</p>
-</h1>
+
 
 ### **2. technique**
 
