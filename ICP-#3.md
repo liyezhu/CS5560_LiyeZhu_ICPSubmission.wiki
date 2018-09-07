@@ -1,3 +1,22 @@
 Submit your ICP3 with an explanation of each technique corresponding to your abstract.
 
 Explain meaningful results from the output from the topic.
+
+### **CS5560 Knowledge Discovery and Management**
+### **In Class Exercise #1**
+<h2>
+</h2>
+# **1. overview**
+OpenIE and WordNet is used in this exercise.
+# **2. technique**
+
+# **3. results**
+
+<h2>
+<p>Here's the screenshots:</p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP1/screenshot/screenshot1.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP1/screenshot/screenshot2.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP1/screenshot/screenshot3.png" /></p>
+
+<p><a href="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP1/code">Link to the source code</a></p>
+</h2>
