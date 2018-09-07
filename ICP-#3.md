@@ -10,6 +10,9 @@
 <p>   1. OpenIE</p>
 <p>   It refers to the extraction  of structured  relation triples  from plain  text.</p>
 <p>   2. WordNet</p>
+<p>is a large lexical database  of English.  Nouns, verbs, adjectives  and adverbs are grouped  into sets of cognitive synonyms (synsets),  each expressing  a distinct  concept. </p>
+
+
 ### **3. results**
 
 <h2>
