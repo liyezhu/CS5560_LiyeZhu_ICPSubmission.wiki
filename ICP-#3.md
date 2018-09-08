@@ -8,7 +8,7 @@
 ### **2. technique**
 <p>1. OpenIE</p>
 <p>It refers to the extraction of structured relation triples from plain text. </p>
-<p>In general, we use the library from apache spark and CoreNLP to achieve this function. First, SparkContext is used to get the data from the text file of abstracts, we use the map function to get every line of the text file. And for each line, using CoreNLP to extract relation triples.</p>
+<p>In general, we use the library from apache spark and CoreNLP to achieve this function. First, SparkContext is used to get the data from the text file of abstracts, we use the map function to get every line of the text file. And for each line, using CoreNLP to extract relation triplets.</p>
 
 <p>2. WordNet</p>
 <p>a large lexical database of English. Nouns, verbs, adjectives  and adverbs are grouped into sets of cognitive synonyms (synsets), each expressing a distinct concept. </p>
@@ -16,7 +16,7 @@
 
 ### **3. results**
 <p>1. OpenIE</p>
-<p>The output shows all the structured relation triples. And the structure is [noun, verb, noun, num], or [object, relation, subject, num]. The num represents confidence of the extraction. 1.0 means it's useful and meaningful.</p>
+<p>The output shows all the structured relation triples. And the structure is [noun, verb, noun, num], or [object, relation, subject, num]. The num represents confidence of the relation. 1.0 means it's useful and meaningful.</p>
 <p>Here's the screenshots:</p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP3/screenshot/openie1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP3/screenshot/openie2.png" /></p>
