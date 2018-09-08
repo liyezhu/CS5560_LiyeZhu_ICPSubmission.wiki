@@ -18,7 +18,7 @@
 <p>1. OpenIE</p>
 <p>The output shows all the structured relation triples. And the structure is [noun, verb, noun, num], or [object, relation, subject, num]. The num represents confidence of the extraction. 1.0 means it's useful and meaningful.</p>
 <p>Here's the screenshots:</p>
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP3/screenshot/openie1.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP3/screenshot/openie1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP3/screenshot/openie2.png" /></p>
 
 <p>2. WordNet</p>
