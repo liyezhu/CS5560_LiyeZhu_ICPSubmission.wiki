@@ -11,18 +11,22 @@
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/bioNLP1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/bioNLP2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/bioNLP3.png" /></p>
-<p>4.Perform Basic NLP (Tokenization, Lemmatization) and provide the statistics5.</p>
-<p>Perform Valid Word Filtering & Valid Medical Word Filtering and provide the statistics</p>
+
+<p>4.Perform Basic NLP (Tokenization, Lemmatization) and provide the statistics</p>
 <p>Here's the screenshot of the key code of counting the number of pos_noun, pos_verb and ner_name:</p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/basic2.png" /></p>
-<p>Here's the screenshot of the code of counting the number of valid words in wordnet:</p>
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/wordnetcode.png" /></p>
 <p>Here's the screenshot of the code of counting the number of triplets:</p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/tripletcode.png" /></p>
 <p>Here's the screenshots of output:</p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/basic1.png" /></p>
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/bioNLP2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/triplet1.png" /></p>
+
+
+<p>5.Perform Valid Word Filtering & Valid Medical Word Filtering and provide the statistics</p>
+<p>Here's the screenshot of the code of counting the number of valid words in wordnet:</p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/wordnetcode.png" /></p>
+<p>Here's the screenshots of output:</p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/bioNLP2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/wordnet.png" /></p>
 </h2>
 
