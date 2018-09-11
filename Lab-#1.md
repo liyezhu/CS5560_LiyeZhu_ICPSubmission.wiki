@@ -17,6 +17,10 @@
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/basic1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/basic2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/bioNLP2.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/tripletcode.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/triplet1.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/wordnetcode.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/Lab1/documentation/wordnet.png" /></p>
 </h2>
 
 <h2>
