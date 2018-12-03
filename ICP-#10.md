@@ -4,13 +4,13 @@
 
 ### **screenshots are as follow**
 <p>1. visualize retalted ontology</p> 
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP10/screenshots/picture2.png" /></p>
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP10/screenshots/picture3.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture2.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture3.png" /></p>
 <p>2. visualize your own ontology</p> 
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/tree/master/ICP10/screenshots/picture1.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture1.png" /></p>
 <p>3. ontology schema</p> 
 <p>classes:</p> 
-<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/class.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/classs.png" /></p>
 <p>triplets:</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/triplets.png" /></p>
 <p>individuals:</p> 
