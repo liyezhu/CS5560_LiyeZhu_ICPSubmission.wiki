@@ -3,7 +3,7 @@
 <h2><p></p></h2>
 
 ### **screenshots are as follow**
-<p>1. word could of top words according to tfidf</p> 
+<p>1. word cloud of top words according to tfidf</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/wordcloud.png" /></p>
 <p>1. visualize retalted ontology</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture2.png" /></p>
