@@ -5,12 +5,12 @@
 ### **screenshots are as follow**
 <p>1. word cloud of top words according to tfidf</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/wordcloud.png" /></p>
-<p>1. visualize retalted ontology</p> 
+<p>2. visualize retalted ontology</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture3.png" /></p>
-<p>2. visualize your own ontology</p> 
+<p>3. visualize your own ontology</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/picture1.png" /></p>
-<p>3. ontology schema</p> 
+<p>4. ontology schema</p> 
 <p>classes:</p> 
 <p><img src="https://github.com/liyezhu/CS5560_LiyeZhu_ICPSubmission/blob/master/ICP10/screenshots/classs.png" /></p>
 <p>triplets:</p> 
